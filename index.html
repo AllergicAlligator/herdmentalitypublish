@@ -356,7 +356,7 @@ function showPreRound(round, scoreboard) {
 }
 
 function connect(onOpen) {
-    ws = new WebSocket("wss://herd-mentality-f2gw.onrender.com");
+    ws = new WebSocket("wss://herdmentalitypublish.onrender.com");
     ws.onopen = onOpen;
     ws.onmessage = (event) => {
         const data = JSON.parse(event.data);
