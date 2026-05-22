@@ -1,11 +1,11 @@
-import asyncio
-import websockets
-import json
-import random
-import string
-from functions import countanswers, winners
+import asyncio #helps with binding your data APIs/execute tasks that wait for a response without blocking other tasks
+import websockets #used for two computers to communicate in real time
+import json #javascript
+import random # randomizing
+import string # access to a collection of string constants built into Python
+from functions import countanswers, winners 
 from prompts import prompts
-import os
+import os # gives access to the computer's operating system features from Python
 
 rooms = {}
 
